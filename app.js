@@ -1,4 +1,4 @@
-let btn = document.querySelector("button");
+let btn = document.querySelector("button"); // random color code
 btn.addEventListener("click", genratecolor);
 
 function genratecolor(){
